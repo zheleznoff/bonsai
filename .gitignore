@@ -1,0 +1,21 @@
+# Rust / Cargo build artifacts
+/target/
+/dist/
+**/*.rs.bk
+*.pdb
+
+# Profiling & coverage artifacts
+*.profraw
+*.profdata
+flamegraph.svg
+
+# OS & editor files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
